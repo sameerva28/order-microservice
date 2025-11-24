@@ -3,7 +3,6 @@
 This pipeline builds a Docker image with **Docker-in-Docker (DinD)** and **pushes** it to **Amazon ECR** using **OIDC** (no long-lived AWS keys).
 
 ---
-##
 ## Pipeline file
 
 The pipeline lives in `.gitlab-ci.yml` and contains a single job: `build-and-push`.
